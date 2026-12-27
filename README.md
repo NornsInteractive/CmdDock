@@ -1,11 +1,17 @@
 # CmdDock (快捷命令启动坞)
 
+[English](README.en.md)
+
+## 初次使用示例
+
+Windows 11 与 .NET 8 / Windows App SDK；安装符合当前设备签名要求的 MSIX 或使用本地开发环境。先打开管理应用，新建一个无副作用的 PowerShell 命令 `Get-Date` 并选择普通权限，在管理端执行确认日期及成功状态，再固定小组件（Win+W）检查按钮触发和日志。勿直接以管理员运行未知命令；重启、清理、提权等操作须明确确认。小组件缺失先核对包身份、签名和注册状态，参照仓库注册脚本，不能绕过签名要求。源码要求本机 Windows SDK 10.0.26100，非 Windows 不能验证宿主。
+
 > 专为 Windows 11 打造的快捷命令小组件，常驻任务栏左下角小组件面板，支持一键触发系统运维与开发脚本，支持上架微软商店 (Microsoft Store)。
 
 [![.NET 8](https://img.shields.io/badge/.NET-8.0-blue.svg)](https://dotnet.microsoft.com/)
 [![Windows App SDK](https://img.shields.io/badge/Windows%20App%20SDK-1.5%2B-blueviolet.svg)](https://learn.microsoft.com/en-us/windows/apps/windows-app-sdk/)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2011-0078D4.svg)](https://www.microsoft.com/windows)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+原 README 标注 MIT，但当前未追踪 LICENSE，重新分发前确认许可。
 
 ---
 
@@ -19,7 +25,7 @@
 - 🛠️ **多引擎脚本执行**：
   - **PowerShell** / **CMD** / **WSL (Linux Bash)** / **可执行程序 (Exe)** / **系统 URL 协议**。
   - 支持**后台静默执行**（捕获日志与返回值）、**弹出独立终端窗口**、**管理员提权运行 (RunAs Admin)**。
-- 🛡️ **安全与误触防护**：高危系统操作支持二次确认保护，完全符合微软商店安全审核标准。
+- 🛡️ **安全与误触防护**：高危系统操作支持二次确认保护，旨在减少误触，仍需实际商店审核。
 - 🎨 **现代 Fluent Design 界面**：WinUI 3 编写的管理主程序，支持 Mica 云母透明材质、深浅色模式自适应。
 - 📦 **开箱即用预设库**：内置一键刷新 DNS、重启 Explorer、清理剪贴板、端口排查、Docker 状态、一键锁屏等实用脚本。
 
